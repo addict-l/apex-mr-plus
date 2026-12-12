@@ -1,0 +1,12 @@
+string arm_id
+string[] joint_names
+trajectory_msgs/JointTrajectory trajectory
+ObjectPoseState[] scene_objects
+string[] allowed_contact_pairs    # "linkA:objB"
+float64 check_dt                  # default 0.01s (100Hz)
+---
+bool collision_free
+float64 min_distance_m
+int32 first_collision_sample
+string first_collision_pair
+float64 compute_time_ms

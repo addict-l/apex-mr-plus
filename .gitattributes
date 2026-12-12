@@ -1,7 +1,8 @@
-# Preserve exact bytes so the recorded scene/controller hashes survive cloning.
+# Keep archived data byte-exact on every platform.
 * -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
-*.ttt binary
 *.png binary
-*.jpg binary
-*.jpeg binary
+*.gif binary
 *.mp4 binary
+*.gz binary
+*.pdf binary
+sim_coppeliasim/docs/figures/**/*.svg binary

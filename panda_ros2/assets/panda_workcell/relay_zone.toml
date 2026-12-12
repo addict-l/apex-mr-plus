@@ -1,0 +1,58 @@
+name = "relay_zone"
+table_frame = "worktable"
+blocks_catalog = "panda_blocks_catalog.toml"
+slot_z_reference = "bottom"
+pregrasp_width_m = 0.072
+description = "桌面中转。右臂放下并撤离后，左臂重新夹取红色积木。"
+instruction = "使用共享桌面中转区域将红色积木送至左侧目标。"
+goal = ["at(red, board_l1)"]
+arms = ["A", "B"]
+
+[relay_zone]
+site = "buffer_zone"
+mode = "optimized"
+x_range_m = [-0.14, 0.14]
+y_range_m = [-0.26, 0.12]
+yaw_range_rad = [-0.7853981633974483, 0.7853981633974483]
+fixed_xy_m = [0.0, -0.30]
+fixed_yaw_rad = 0.0
+
+[[arm]]
+id = "A"
+home = [-0.30, 0.30, 0.20]
+speed = 0.25
+
+[[arm]]
+id = "B"
+home = [0.30, 0.30, 0.20]
+speed = 0.25
+
+[[location]]
+id = "stock_r1"
+kind = "stock"
+pos = [0.33, -0.20, 0.0]
+support_surfaces = ["worktable"]
+
+[[location]]
+id = "buffer_zone"
+kind = "buffer"
+pos = [0.0, -0.07, 0.0]
+support_surfaces = ["worktable"]
+
+[[location]]
+id = "board_l1"
+kind = "board"
+pos = [-0.15, 0.20, 0.0]
+support_surfaces = ["worktable"]
+
+[[block]]
+id = "red"
+type = "2x4"
+at = "stock_r1"
+
+[capabilities.reach]
+default = "INVALID"
+valid = { A = ["buffer_zone", "board_l1"], B = ["stock_r1", "buffer_zone"] }
+
+[capabilities.liftable]
+default = "VALID"

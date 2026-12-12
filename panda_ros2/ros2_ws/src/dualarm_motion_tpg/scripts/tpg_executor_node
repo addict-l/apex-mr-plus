@@ -1,0 +1,5 @@
+#!/usr/bin/env python3
+from dualarm_motion_tpg.executor import main
+
+if __name__ == "__main__":
+    main()

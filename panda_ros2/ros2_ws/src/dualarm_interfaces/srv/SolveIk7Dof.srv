@@ -1,0 +1,10 @@
+string arm_id
+geometry_msgs/PoseStamped target_pose
+float64[] seed_q                  # 7 joints
+float64[] nullspace_q7_candidates # optional redundant joint seeds
+ObjectPoseState[] scene_objects
+---
+bool success
+float64[7] solution_q
+float64 min_distance_m
+string message

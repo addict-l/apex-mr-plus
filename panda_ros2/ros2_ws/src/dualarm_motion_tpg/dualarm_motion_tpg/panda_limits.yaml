@@ -1,0 +1,54 @@
+{
+  "robot": "franka_emika_panda",
+  "dof": 7,
+  "joint_names_template": [
+    "{arm}_panda_joint1",
+    "{arm}_panda_joint2",
+    "{arm}_panda_joint3",
+    "{arm}_panda_joint4",
+    "{arm}_panda_joint5",
+    "{arm}_panda_joint6",
+    "{arm}_panda_joint7"
+  ],
+  "fci_hard_limits": {
+    "q_min_rad": [-2.8973, -1.7628, -2.8973, -3.0718, -2.8973, -0.0175, -2.8973],
+    "q_max_rad": [2.8973, 1.7628, 2.8973, -0.0698, 2.8973, 3.7525, 2.8973],
+    "dq_max_rad_s": [2.1750, 2.1750, 2.1750, 2.1750, 2.6100, 2.6100, 2.6100],
+    "ddq_max_rad_s2": [15.0, 7.5, 10.0, 12.5, 15.0, 20.0, 20.0],
+    "dddq_max_rad_s3": [7500.0, 3750.0, 5000.0, 6250.0, 7500.0, 10000.0, 10000.0]
+  },
+  "profiles": {
+    "normal": {
+      "position_margin_rad": 0.05,
+      "vel_scale": 0.40,
+      "acc_scale": 0.30,
+      "jerk_scale": 0.25,
+      "max_dt_s": 0.05,
+      "min_dt_s": 0.0005,
+      "start_continuity_tol_rad": 0.02,
+      "endpoint_vel_tol_rad_s": 0.05,
+      "endpoint_acc_tol_rad_s2": 0.50,
+      "declared_vs_fd_vel_tol_rad_s": 0.25
+    },
+    "first_bringup": {
+      "position_margin_rad": 0.08,
+      "vel_scale": 0.15,
+      "acc_scale": 0.15,
+      "jerk_scale": 0.10,
+      "max_dt_s": 0.05,
+      "min_dt_s": 0.0005,
+      "start_continuity_tol_rad": 0.015,
+      "endpoint_vel_tol_rad_s": 0.02,
+      "endpoint_acc_tol_rad_s2": 0.25,
+      "declared_vs_fd_vel_tol_rad_s": 0.15
+    }
+  },
+  "workspace_geofence_m": {
+    "x_min": -0.95,
+    "x_max": 0.95,
+    "y_min": -0.95,
+    "y_max": 0.95,
+    "z_min": 0.02,
+    "z_max": 1.35
+  }
+}

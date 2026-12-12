@@ -1,0 +1,104 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Kinematic origins and meshes follow the Franka Panda distributed in
+       moveit_resources_panda_description. Joint limits follow the Panda FCI. -->
+  <xacro:property name="mesh_dir" value="package://moveit_resources_panda_description/meshes"/>
+  <xacro:property name="lower" value="${[-2.8973,-1.7628,-2.8973,-3.0718,-2.8973,-0.0175,-2.8973]}"/>
+  <xacro:property name="upper" value="${[2.8973,1.7628,2.8973,-0.0698,2.8973,3.7525,2.8973]}"/>
+  <xacro:property name="speed" value="${[2.175,2.175,2.175,2.175,2.61,2.61,2.61]}"/>
+  <xacro:property name="torque" value="${[87,87,87,87,12,12,12]}"/>
+  <xacro:property name="home_q" value="${[0,-pi/4,0,-3*pi/4,0,pi/2,pi/4]}"/>
+
+  <xacro:macro name="mesh_link" params="name mesh yaw:=0">
+    <link name="${name}">
+      <visual>
+        <origin rpy="0 0 ${yaw}"/>
+        <geometry><mesh filename="${mesh_dir}/visual/${mesh}.dae"/></geometry>
+      </visual>
+      <collision>
+        <origin rpy="0 0 ${yaw}"/>
+        <geometry><mesh filename="${mesh_dir}/collision/${mesh}.stl"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+  <xacro:macro name="segment" params="prefix n xyz roll">
+    <xacro:mesh_link name="${prefix}link${n}" mesh="link${n}"/>
+    <joint name="${prefix}joint${n}" type="revolute">
+      <parent link="${prefix}link${n-1}"/><child link="${prefix}link${n}"/>
+      <origin xyz="${xyz}" rpy="${roll} 0 0"/><axis xyz="0 0 1"/>
+      <limit lower="${lower[n-1]}" upper="${upper[n-1]}" velocity="${speed[n-1]}" effort="${torque[n-1]}"/>
+    </joint>
+  </xacro:macro>
+  <xacro:macro name="finger" params="prefix name n direction yaw">
+    <xacro:mesh_link name="${prefix}${name}" mesh="finger" yaw="${yaw}"/>
+    <joint name="${prefix}finger_joint${n}" type="prismatic">
+      <parent link="${prefix}hand"/><child link="${prefix}${name}"/>
+      <origin xyz="0 0 0.0584"/><axis xyz="0 ${direction} 0"/>
+      <limit lower="0" upper="0.04" effort="20" velocity="0.2"/>
+      <xacro:if value="${n==2}"><mimic joint="${prefix}finger_joint1"/></xacro:if>
+    </joint>
+  </xacro:macro>
+
+  <xacro:macro name="controlled_joint" params="name initial minimum maximum">
+    <joint name="${name}">
+      <command_interface name="position">
+        <param name="min">${minimum}</param><param name="max">${maximum}</param>
+      </command_interface>
+      <state_interface name="position"><param name="initial_value">${initial}</param></state_interface>
+      <state_interface name="velocity"><param name="initial_value">0</param></state_interface>
+    </joint>
+  </xacro:macro>
+  <xacro:macro name="controlled_segment" params="prefix n">
+    <xacro:controlled_joint name="${prefix}joint${n}" initial="${home_q[n-1]}"
+                            minimum="${lower[n-1]}" maximum="${upper[n-1]}"/>
+  </xacro:macro>
+  <xacro:macro name="panda_arm" params="side x yaw">
+    <xacro:property name="p" value="${side}_panda_"/>
+    <xacro:mesh_link name="${p}link0" mesh="link0"/>
+    <joint name="${p}mount" type="fixed">
+      <parent link="worktable"/><child link="${p}link0"/>
+      <origin xyz="${x} 0.36 0" rpy="0 0 ${yaw}"/>
+    </joint>
+    <xacro:segment prefix="${p}" n="1" xyz="0 0 0.333" roll="0"/>
+    <xacro:segment prefix="${p}" n="2" xyz="0 0 0" roll="${-pi/2}"/>
+    <xacro:segment prefix="${p}" n="3" xyz="0 -0.316 0" roll="${pi/2}"/>
+    <xacro:segment prefix="${p}" n="4" xyz="0.0825 0 0" roll="${pi/2}"/>
+    <xacro:segment prefix="${p}" n="5" xyz="-0.0825 0.384 0" roll="${-pi/2}"/>
+    <xacro:segment prefix="${p}" n="6" xyz="0 0 0" roll="${pi/2}"/>
+    <xacro:segment prefix="${p}" n="7" xyz="0.088 0 0" roll="${pi/2}"/>
+    <link name="${p}link8"/>
+    <joint name="${p}joint8" type="fixed">
+      <parent link="${p}link7"/><child link="${p}link8"/><origin xyz="0 0 0.107"/>
+    </joint>
+    <xacro:mesh_link name="${p}hand" mesh="hand"/>
+    <joint name="${p}hand_joint" type="fixed">
+      <parent link="${p}link8"/><child link="${p}hand"/><origin rpy="0 0 ${-pi/4}"/>
+    </joint>
+    <link name="${p}hand_tcp"/>
+    <joint name="${p}hand_tcp_joint" type="fixed">
+      <parent link="${p}hand"/><child link="${p}hand_tcp"/><origin xyz="0 0 0.1034"/>
+    </joint>
+    <xacro:finger prefix="${p}" name="leftfinger" n="1" direction="1" yaw="0"/>
+    <xacro:finger prefix="${p}" name="rightfinger" n="2" direction="-1" yaw="${pi}"/>
+
+    <xacro:if value="${'$(arg hardware_mode)' == 'mock'}">
+      <ros2_control name="${side}_panda_mock" type="system">
+        <hardware><plugin>mock_components/GenericSystem</plugin></hardware>
+        <xacro:controlled_segment prefix="${p}" n="1"/>
+        <xacro:controlled_segment prefix="${p}" n="2"/>
+        <xacro:controlled_segment prefix="${p}" n="3"/>
+        <xacro:controlled_segment prefix="${p}" n="4"/>
+        <xacro:controlled_segment prefix="${p}" n="5"/>
+        <xacro:controlled_segment prefix="${p}" n="6"/>
+        <xacro:controlled_segment prefix="${p}" n="7"/>
+        <xacro:controlled_joint name="${p}finger_joint1" initial="0.04" minimum="0" maximum="0.04"/>
+        <joint name="${p}finger_joint2">
+          <param name="mimic">${p}finger_joint1</param>
+          <param name="multiplier">1</param>
+          <state_interface name="position"><param name="initial_value">0.04</param></state_interface>
+          <state_interface name="velocity"><param name="initial_value">0</param></state_interface>
+        </joint>
+      </ros2_control>
+    </xacro:if>
+  </xacro:macro>
+</robot>

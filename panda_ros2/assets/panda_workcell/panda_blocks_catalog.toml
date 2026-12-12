@@ -1,0 +1,52 @@
+# Panda workcell geometry. Sizes are full box lengths in local x/y/z, metres.
+# Masses are in kilograms. All parts are grasped across the 45 mm y dimension.
+
+[panda_hand]
+# Lower end of the original Hand's 30–70 N continuous grasping force range.
+# Physical compression testing of each printed/wooden fixture is pending.
+grasp_force_n = 30.0
+
+[type."2x4"]
+size = [0.060, 0.045, 0.040]
+mass = 0.10
+grasp_axis = "y"
+
+[type."tower_base"]
+size = [0.060, 0.045, 0.040]
+mass = 0.12
+grasp_axis = "y"
+
+[type."tower_middle"]
+size = [0.060, 0.045, 0.040]
+mass = 0.10
+grasp_axis = "y"
+
+[type."tower_top"]
+size = [0.060, 0.045, 0.040]
+mass = 0.08
+grasp_axis = "y"
+
+[type."pillar_type"]
+size = [0.060, 0.045, 0.040]
+mass = 0.12
+grasp_axis = "y"
+
+[type."beam_type"]
+size = [0.220, 0.045, 0.030]
+mass = 0.18
+grasp_axis = "y"
+
+[type."counterweight_type"]
+size = [0.060, 0.045, 0.040]
+mass = 0.15
+grasp_axis = "y"
+
+[type."temporary_type1"]
+size = [0.060, 0.045, 0.020]
+mass = 0.06
+grasp_axis = "y"
+
+[type."temporary_type2"]
+size = [0.060, 0.045, 0.020]
+mass = 0.06
+grasp_axis = "y"

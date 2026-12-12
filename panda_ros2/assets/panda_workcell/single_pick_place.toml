@@ -1,0 +1,40 @@
+name = "single_pick_place"
+# xyz coordinates are relative to the top of the worktable, in metres.
+table_frame = "worktable"
+blocks_catalog = "panda_blocks_catalog.toml"
+slot_z_reference = "bottom"
+pregrasp_width_m = 0.072
+description = "单臂将红块从料位放到底板。"
+instruction = "把中央那块红色积木放到底板中间的位置。"
+goal = ["at(red, board_c)"]
+fill_all_slots = true
+arms = ["A"]
+
+[[arm]]
+id = "A"
+home = [-0.30, 0.30, 0.20]
+speed = 0.25
+
+[[location]]
+id = "stock_c"
+kind = "stock"
+pos = [-0.320, -0.150, 0.000]
+support_surfaces = ["worktable"]
+
+[[location]]
+id = "board_c"
+kind = "board"
+pos = [-0.150, 0.120, 0.000]
+support_surfaces = ["worktable"]
+
+[[block]]
+id = "red"
+type = "2x4"
+at = "stock_c"
+
+[capabilities.reach]
+default = "INVALID"
+valid = { A = ["stock_c", "board_c"] }
+
+[capabilities.liftable]
+default = "VALID"

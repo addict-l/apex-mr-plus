@@ -1,0 +1,11 @@
+TpgGraph graph
+bool dry_run_only
+bool first_bringup
+---
+bool success
+string final_state
+string[] completed_nodes
+float64 wall_duration_s
+string summary_json
+---
+TpgExecutionStatus status

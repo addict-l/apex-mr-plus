@@ -1,26 +1,60 @@
-# APEX MR 双臂积木：Scene 3 上方运输与连续运动
+<h1 align="center">APEX-MR+</h1>
 
-当前工程：[apex_mr_scene3](apex_mr_scene3/README.md)。最新运行 **`20261105T121655Z-b7a8b9ea`** 已通过完整动力学与独立审计，主场景已更新。
+<p align="center">
+  <strong>Dual-arm assembly planning, scheduling and fault recovery</strong><br>
+  <a href="panda_ros2/">Panda · ROS 2</a> &nbsp; / &nbsp;
+  <a href="#quick-start">Quick start</a> &nbsp; / &nbsp;
+  <a href="sim_coppeliasim/">Simulation archive</a> &nbsp; / &nbsp;
+  <a href="panda_ros2/README.md">中文文档</a>
+</p>
 
-工时 **317.08 → 309.42 s**，再减少 7.66 s。取架接近基座 237.43° → 144.21°，回库接近 221.47° → 162.58°，最后 Gate 抬升 197.88° → 接近 0°。回库阶段本身更慢，完整流程更快；当前路径不宣称全局最优。
+**2.0 · [Franka Panda](panda_ros2/)** is the active workspace. SkillNet assigns each step to an arm. A C++ planner finds collision-free joint paths, then a temporal plan graph (TPG) lets the arms move in parallel. If a grasp fails, the planner keeps completed steps and replans from the observed state.
 
-134 个参考任务、353 个实际节点和 719 条依赖全部通过；临时支撑已回收，Gate 关闭，双臂空手，永久结构通过实际 8 N 验载。147 项软件测试、5403 个完整名义几何采样和主场景冷加载也通过。
+[![Two simulated arms transfer blocks and finish a bridge in CoppeliaSim](sim_coppeliasim/docs/media/bridge.gif)](https://raw.githubusercontent.com/addict-l/apex-mr-plus/main/sim_coppeliasim/docs/media/mode-b.mp4)
 
-双击 [Open_Scene3.cmd](apex_mr_scene3/Open_Scene3.cmd) 并点击 ▶。
+<p align="center">
+  <strong>1.x archive · CoppeliaSim · Dual UR5 scene</strong><br>
+  <a href="https://raw.githubusercontent.com/addict-l/apex-mr-plus/main/sim_coppeliasim/docs/media/handovers.mp4">Handover close-up · 15 s</a> &nbsp; / &nbsp;
+  <a href="https://raw.githubusercontent.com/addict-l/apex-mr-plus/main/sim_coppeliasim/docs/media/mode-b.mp4">Full assembly · 58 s</a> &nbsp; / &nbsp;
+  <a href="https://raw.githubusercontent.com/addict-l/apex-mr-plus/main/sim_coppeliasim/docs/media/mode-a.mp4">Free reach · 35 s</a>
+</p>
 
-克隆后安装 CoppeliaSim Edu 4.10 和 Python 3.11，再运行 `python -m pip install -r apex_mr_scene3/requirements.txt`。默认模拟器目录为 `C:\Program Files\CoppeliaRobotics\CoppeliaSimEdu`；其他安装位置可通过 `COPPELIASIM_ROOT` 指定。仓库可放在其他目录，文档中的 `D:/APEX_MR_Plus` 为原开发路径。
-可查看 [实测转角与工时图](apex_mr_scene3/results/base_rotation_investigation/base_rotation_comparison.png)、[加速回放](apex_mr_scene3/results/apex/scene3_execution.mp4)、[本轮独立审核](apex_mr_scene3/results/base_rotation_investigation/independent_audit.json)。
+## Panda results
 
-- [Open_Scene3.cmd](apex_mr_scene3/Open_Scene3.cmd)：打开已发布的可执行主场景。
-- `apex_mr_scene3/Build_Scene3.cmd`：构建正式动态源场景，不覆盖主场景。
-- `apex_mr_scene3/Plan_Scene3.cmd`：正式 ILP → RRT-Connect → TPG 规划与名义几何验证，不执行动力学。
-- **[Run_Scene3_APEX.cmd](apex_mr_scene3/Run_Scene3_APEX.cmd)**：运行新场景的 ILP → RRT-Connect → TPG → 动力学流水线，尝试复用签名匹配的计划。
-- [Replan_Scene3_APEX.cmd](apex_mr_scene3/Replan_Scene3_APEX.cmd)：完整重算新场景；可附加 `--plan-only` 只做规划、`--no-video` 关闭录像、`--rebuild-scene` 重建动态源场景。
-- `apex_mr_scene3/Open_Scene3_Preview.cmd / Build_Scene3_Preview.cmd`：单独打开或重建历史五状态设计预览，不覆盖主场景或动态源场景。
-- `apex_mr_scene3/Plan_Scene3_Abstract.cmd`：保留的纯离散生命周期枚举基线，不生成机器人路径。
-- `apex_mr_scene1/Open_APEX_MR_Plus.cmd`：打开归档的旧场景。
-- `apex_mr_scene1/Run_Normal_Mode.cmd`：运行旧场景原有的动力学流程。
+The [ROS 2 Humble benchmark](panda_ros2/README.md) covers four tasks at two speed settings. Moving inverse kinematics, path search and trajectory checks into C++ made compilation **3.60× faster**.
 
-2026-11-03 已将原工程完整移动至 `apex_mr_scene1`；318 个文件逐一核对 SHA-256，内容保持一致。清单见 `archive_manifest.json`。Git 历史仍在本目录。旧报告中的历史绝对路径保留，旧命令示例里的 `cd D:\APEX_MR_Plus` 应改为 `cd D:\APEX_MR_Plus\apex_mr_scene1`；官方启动脚本自动使用新目录。
+| Experiment | Before | After |
+| :--- | ---: | ---: |
+| [Trajectory compilation](panda_ros2/ros2_ws/src/dualarm_geometry_cpp/src/geometry_planning.cpp) · eight exports | 352.46 s | **98.01 s** |
+| [Tower planning](panda_ros2/assets/panda_workcell/tower.toml) · symbolic search | 2.944 s | **0.126 s** |
+| [Tabletop relay](panda_ros2/assets/panda_workcell/relay_zone.toml) · fixed vs optimized placement | 21.27 s | **17.94 s** |
 
-Scene 1 的动力学结果只属于原场景。Scene 3 的状态预览与离散计划不能视为新场景的动力学验收。
+All 25,461 samples in the eight exports passed the software FCI checks. For the Panda relay, one arm sets the block down and withdraws before the other picks it up. These results cover simulation and mock hardware.
+
+## Dual-arm scheduling
+
+In the [nine-block bridge simulation](sim_coppeliasim/), the final schedule cuts free-reach assembly from **38.41 to 35.36 s**. With four required handovers, it drops from **62.25 to 58.01 s**. The dashed lines mark each exchange.
+
+[![Dual-arm TPG timelines for free reach and four handovers, comparing v1.3.5 and Phase 4 v2](sim_coppeliasim/docs/figures/phase4_v2/fig3_v2_dual_arm_timelines.png)](sim_coppeliasim/docs/figures/phase4_v2/fig3_v2_dual_arm_timelines.png)
+
+[All TPG figures](sim_coppeliasim/docs/figures/) · [Replay checks](sim_coppeliasim/evidence/) · [Graph data](sim_coppeliasim/evidence/v2/B2/) · [Motion compiler](sim_coppeliasim/bridge/) · [Research slides](https://github.com/addict-l/apex-mr-plus/blob/eaf0132e0886c51955a4ebe903b9bbe136f7ff2f/frozen_v135_algorithm_and_ppt/ppt_and_media/DualArm_SkillNet_APEX_MR_Presentation.pdf)
+
+## Quick start
+
+Build and test all six Panda packages in Docker. A shallow clone keeps historical assets out of the download.
+
+```bash
+git clone --depth 1 https://github.com/addict-l/apex-mr-plus.git
+cd apex-mr-plus/panda_ros2
+docker compose -f docker/docker-compose.yml build
+docker compose -f docker/docker-compose.yml run --rm ros2_dev bash -ec '
+  cd /workspace/ros2_ws
+  colcon build --symlink-install
+  source install/setup.bash
+  colcon test --return-code-on-test-failure
+  colcon test-result --verbose'
+```
+
+To inspect the archived simulation with just Python 3.11, run `python sim_coppeliasim/evidence/verify.py` from the repository root.
+
+<sub>2.0 source snapshot &nbsp;·&nbsp; <code>2768bffc73edad27b322e065dd6fa3545b97e551</code> &nbsp;·&nbsp; <a href="https://github.com/addict-l/apex-mr-plus/tags">Archived branches</a></sub>

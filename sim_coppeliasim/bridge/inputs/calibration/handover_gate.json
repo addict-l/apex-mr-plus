@@ -1,0 +1,350 @@
+{
+  "passed": true,
+  "scene_sha256": "f79e0e2f407b54dbfc7af4ea92bcc2588562c311c9d17636aca9ba6ab8d56372",
+  "handover_revision": "v1-height-entry-lateral-withdrawal",
+  "task_sha256": "811529b9e27a7400f0b9dff63c3115ae16844d1ddb857cf7a09440fd8d1a93a9",
+  "directions": [
+    {
+      "id": "A_to_B",
+      "passed": true,
+      "candidate": {
+        "tilt_deg": 65.0,
+        "taker_tilt_deg": 45.0,
+        "taker_offset_m": 0.008,
+        "giver_height_m": 0.0058,
+        "taker_height_m": 0.0142,
+        "giver_outboard_m": 0.007,
+        "tool_pair": {
+          "ok": true,
+          "distance_m": 0.0018597210505563442,
+          "pair": [
+            "Grip_pad",
+            "Grip_pad"
+          ],
+          "lower_bound": false
+        },
+        "giver_stock_board": {
+          "ok": true,
+          "distance_m": 0.0022804169172105705,
+          "pair": [
+            "Grip_pad",
+            "Main_plate_48x32"
+          ],
+          "lower_bound": false
+        },
+        "taker_at_placed_obstacles": {
+          "Orange_01": {
+            "ok": true,
+            "distance_m": 0.014096103540057503,
+            "pair": [
+              "Grip_pad",
+              "Orange_01"
+            ],
+            "lower_bound": false
+          },
+          "Blue_02": {
+            "ok": true,
+            "distance_m": 0.011617420069955434,
+            "pair": [
+              "Grip_pad",
+              "Blue_02"
+            ],
+            "lower_bound": false
+          }
+        },
+        "score_m": 0.0018597210505563442,
+        "handover_bottom_m": [
+          0.0,
+          0.135,
+          0.238
+        ],
+        "pairs_tested": 1,
+        "clearance": {
+          "pair_handles": [
+            123,
+            124
+          ],
+          "dist_queries": 56,
+          "minimum_distance_m": 0.00016000045835971866,
+          "coll_queries": 44,
+          "ok": true,
+          "distance_is_lower_bound": false,
+          "allowed_collisions": {},
+          "aabb_separated": 2017,
+          "pair": [
+            "/Blue_01 [#123]",
+            "/Blue_02 [#124]"
+          ]
+        },
+        "interarm": {
+          "ok": true,
+          "minimum_distance_m": 0.0004363488101007669,
+          "exact": true,
+          "pair": [
+            "link6_visible",
+            "link4_visible"
+          ]
+        },
+        "wall_fit": {
+          "A": {
+            "ok": true,
+            "closing_axis": "Y",
+            "pads": [
+              {
+                "pad": 58,
+                "sign": -1,
+                "wall_clearance_m": 1.9999958544396346e-06,
+                "contact_band_m": 0.0001,
+                "contact_height_from_bottom_m": [
+                  0.004184823635631444,
+                  0.009404876986832063
+                ],
+                "contact_height_m": 0.0052200533512006195,
+                "pad_tip_height_from_bottom_m": 0.0032241778225785625,
+                "overlap_area_m2": 5.154528115044885e-06,
+                "valid": true
+              },
+              {
+                "pad": 63,
+                "sign": 1,
+                "wall_clearance_m": 2.0000035740094096e-06,
+                "contact_band_m": 0.0001,
+                "contact_height_from_bottom_m": [
+                  0.004184823737673111,
+                  0.009404877034178069
+                ],
+                "contact_height_m": 0.005220053296504958,
+                "pad_tip_height_from_bottom_m": 0.0032241778225639423,
+                "overlap_area_m2": 5.154527930081485e-06,
+                "valid": true
+              }
+            ]
+          },
+          "B": {
+            "ok": true,
+            "closing_axis": "X",
+            "pads": [
+              {
+                "pad": 104,
+                "sign": -1,
+                "wall_clearance_m": 1.9838942481344157e-06,
+                "contact_band_m": 0.0001,
+                "contact_height_from_bottom_m": [
+                  0.014493686256280282,
+                  0.016
+                ],
+                "contact_height_m": 0.0015063137437197182,
+                "pad_tip_height_from_bottom_m": 0.01219038019434314,
+                "overlap_area_m2": 1.1344895687829398e-06,
+                "valid": true
+              },
+              {
+                "pad": 109,
+                "sign": 1,
+                "wall_clearance_m": 2.014928949044259e-06,
+                "contact_band_m": 0.0001,
+                "contact_height_from_bottom_m": [
+                  0.01449394505204326,
+                  0.016
+                ],
+                "contact_height_m": 0.0015060549479567406,
+                "pad_tip_height_from_bottom_m": 0.012190381730387695,
+                "overlap_area_m2": 1.134099211714439e-06,
+                "valid": true
+              }
+            ]
+          }
+        },
+        "qs_rad": {
+          "A": [
+            2.1340726174610576,
+            0.05737635288690155,
+            -2.48201675649326,
+            1.9206383489304144,
+            1.0656547071594364,
+            -1.3099824841577528
+          ],
+          "B": [
+            -1.5679467451565545,
+            -0.41581253346266106,
+            -1.4710404095107876,
+            -2.8226866691551975,
+            -2.3561909861344295,
+            0.004029741216590509
+          ]
+        }
+      }
+    },
+    {
+      "id": "B_to_A",
+      "passed": true,
+      "candidate": {
+        "tilt_deg": 65.0,
+        "taker_tilt_deg": 45.0,
+        "taker_offset_m": 0.008,
+        "giver_height_m": 0.0058,
+        "taker_height_m": 0.0142,
+        "giver_outboard_m": 0.007,
+        "tool_pair": {
+          "ok": true,
+          "distance_m": 0.0018597210505563245,
+          "pair": [
+            "Grip_pad",
+            "Grip_pad"
+          ],
+          "lower_bound": false
+        },
+        "giver_stock_board": {
+          "ok": true,
+          "distance_m": 0.0022804183190963073,
+          "pair": [
+            "Grip_pad",
+            "Main_plate_48x32"
+          ],
+          "lower_bound": false
+        },
+        "taker_at_placed_obstacles": {
+          "Green_01": {
+            "ok": true,
+            "distance_m": 0.014096103540057405,
+            "pair": [
+              "Grip_pad",
+              "Green_01"
+            ],
+            "lower_bound": false
+          },
+          "Red_02": {
+            "ok": true,
+            "distance_m": 0.011617420069955265,
+            "pair": [
+              "Grip_pad",
+              "Red_02"
+            ],
+            "lower_bound": false
+          }
+        },
+        "score_m": 0.0018597210505563245,
+        "handover_bottom_m": [
+          0.0,
+          0.135,
+          0.238
+        ],
+        "pairs_tested": 1,
+        "clearance": {
+          "pair_handles": [
+            121,
+            122
+          ],
+          "dist_queries": 48,
+          "minimum_distance_m": 0.00016000045835971866,
+          "coll_queries": 39,
+          "ok": true,
+          "distance_is_lower_bound": false,
+          "allowed_collisions": {},
+          "aabb_separated": 2022,
+          "pair": [
+            "/Red_01 [#121]",
+            "/Red_02 [#122]"
+          ]
+        },
+        "interarm": {
+          "ok": true,
+          "minimum_distance_m": 0.0018596519923150111,
+          "exact": true,
+          "pair": [
+            "Grip_pad",
+            "Grip_pad"
+          ]
+        },
+        "wall_fit": {
+          "B": {
+            "ok": true,
+            "closing_axis": "Y",
+            "pads": [
+              {
+                "pad": 104,
+                "sign": -1,
+                "wall_clearance_m": 1.942111154069892e-06,
+                "contact_band_m": 0.0001,
+                "contact_height_from_bottom_m": [
+                  0.004184142373790441,
+                  0.009405014097853473
+                ],
+                "contact_height_m": 0.005220871724063032,
+                "pad_tip_height_from_bottom_m": 0.0032242470583893346,
+                "overlap_area_m2": 5.156070361774434e-06,
+                "valid": true
+              },
+              {
+                "pad": 109,
+                "sign": 1,
+                "wall_clearance_m": 2.0519623944934007e-06,
+                "contact_band_m": 0.0001,
+                "contact_height_from_bottom_m": [
+                  0.0041857024784982995,
+                  0.009404874921518654
+                ],
+                "contact_height_m": 0.005219172443020354,
+                "pad_tip_height_from_bottom_m": 0.003224256045344695,
+                "overlap_area_m2": 5.152851443485779e-06,
+                "valid": true
+              }
+            ]
+          },
+          "A": {
+            "ok": true,
+            "closing_axis": "X",
+            "pads": [
+              {
+                "pad": 58,
+                "sign": -1,
+                "wall_clearance_m": 1.999085186712643e-06,
+                "contact_band_m": 0.0001,
+                "contact_height_from_bottom_m": [
+                  0.014493827378719737,
+                  0.016
+                ],
+                "contact_height_m": 0.0015061726212802634,
+                "pad_tip_height_from_bottom_m": 0.012190332478676527,
+                "overlap_area_m2": 1.1342780678138848e-06,
+                "valid": true
+              },
+              {
+                "pad": 63,
+                "sign": 1,
+                "wall_clearance_m": 2.0006389209285824e-06,
+                "contact_band_m": 0.0001,
+                "contact_height_from_bottom_m": [
+                  0.014493842633549534,
+                  0.016
+                ],
+                "contact_height_m": 0.0015061573664504665,
+                "pad_tip_height_from_bottom_m": 0.012190332804205645,
+                "overlap_area_m2": 1.1342549197112823e-06,
+                "valid": true
+              }
+            ]
+          }
+        },
+        "qs_rad": {
+          "B": [
+            -1.1379124714955893,
+            0.1283642177664912,
+            -2.025085275555694,
+            -1.7194111621802592,
+            -1.1807967151868017,
+            -1.3779257531981148
+          ],
+          "A": [
+            2.1797691147075406,
+            -0.03196677582986246,
+            -1.8261221012623503,
+            -0.23230319036780964,
+            0.9520744047303838,
+            0.7784806068383748
+          ]
+        }
+      }
+    }
+  ]
+}

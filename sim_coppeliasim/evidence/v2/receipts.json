@@ -1,0 +1,228 @@
+{
+  "source_run": "Phase 4 release v2 / Stage B",
+  "historical_receipt_sha256": {
+    "reports/trial_receipt_phase4_batch1.json": "38d550f3b6ad3d8dc834de28f232361aad24eae52e25b908df6be1a12c767288",
+    "reports/stage_b_m4_ablation.json": "2714289521f9dff133ac38c88b733f1e277522c3d7fd81772873700e50a05205",
+    "batch2_media/reports/preflight_batch2.json": "4ee82d44a841a8960f1a76a15f9deea7c36bdb2385abdb978d35c15151f9ca25",
+    "batch2_media/reports/media_receipt_batch2_rev1.json": "034a872b9e4d3e44f0f7e78fcadf334ad1e56a79ba8c147b076630d7b122f618",
+    "batch2_media/reports/trial_receipt_phase4_batch2_rev1.json": "92f26ed4bc23f18f9c5ce784a1e712af67d9fbdc5487e8fce7cbb34b73fca47a",
+    "batch2_media/reports/FINAL_RELEASE_V2_NOTES.md": "c2155b518782974250567b6678b0348cd9f8c0024ab7be8c4fec33e17877c4a8"
+  },
+  "cases": {
+    "B1": {
+      "mode": "mode_a",
+      "layout": "L0_nominal",
+      "base_case": "A1",
+      "base_makespan_s": 37.20913377481322,
+      "m4_gain_s": 1.8479956785822296,
+      "source_blobs": {
+        "tpg.json": {
+          "size": 4467745,
+          "sha256": "1358f09d503694c7ecc265e0513abfb0889b392e516571baa40df31867ba70ee"
+        },
+        "reference.json": {
+          "size": 3342432,
+          "sha256": "93db5c040820967a0c7f8888c2352c5dafef46170f64e5a290a2c6f95b2d7ea2"
+        },
+        "replay.json": {
+          "size": 37790829,
+          "sha256": "6e9b6fa9635392d2f549d3ab652e9ec2eeb7ca536dc474706e27c070cd968d74"
+        },
+        "validation.json": {
+          "size": 30834,
+          "sha256": "d3404e4309340cbaec8e35b60579070c61299d26db1cec6b67899bdc40978cc1"
+        },
+        "judge_receipt.json": {
+          "size": 32196,
+          "sha256": "d3e9f720fb9321a3dce177575bf19308b4a02c2d88f813cb85325c3b0cfcc6fa"
+        }
+      },
+      "plan_sha256": "bd32a3b0738d868e2642c89c93e7285fee9c0c0cdda10e74f752f4b78b522497",
+      "scene_sha256": "f79e0e2f407b54dbfc7af4ea92bcc2588562c311c9d17636aca9ba6ab8d56372",
+      "attachments_expected": 18,
+      "handovers_expected": 0,
+      "judge_ok": true,
+      "judge_gates": {
+        "passed": true,
+        "collisions_zero": true,
+        "unapproved_collisions_zero": true,
+        "max_bottom_error_le_1e-11": true,
+        "parts_seated_9": true,
+        "support_zones_4": true,
+        "arms_home": true,
+        "attachments_complete": true,
+        "handovers_complete": true,
+        "withdrawals_complete": true,
+        "key_edge_m0048_s1_m0050_s1": false
+      },
+      "judge_aggregate": false,
+      "judge_key_edge": {
+        "applicable": true,
+        "present": false
+      },
+      "stage_b_passed": true,
+      "stage_b_key_edge": {
+        "applicable": true,
+        "present": true,
+        "edges": [
+          {
+            "type": "type2",
+            "reason": "motion_conflict"
+          }
+        ]
+      }
+    },
+    "B2": {
+      "mode": "mode_b",
+      "layout": "L0_nominal",
+      "base_case": "A2",
+      "base_makespan_s": 59.854042359066874,
+      "m4_gain_s": 1.8479956785822296,
+      "source_blobs": {
+        "tpg.json": {
+          "size": 6166009,
+          "sha256": "b2105cdf31baa8a7df48009c50f7494f89e41e05f0666ca58fa69422ee8518e0"
+        },
+        "reference.json": {
+          "size": 5213811,
+          "sha256": "29c1a5931a30cacc9d086e0db5a4e79ad5b6abc6d58e08ca39c3469306d57ca5"
+        },
+        "replay.json": {
+          "size": 53864244,
+          "sha256": "f5ec87e168562f996ff09b3294ea3f4600737a310e84b1f043516a9c25e17c2b"
+        },
+        "validation.json": {
+          "size": 52160,
+          "sha256": "593cac201828cbcf90d1784d7db908ecad260f6c529411e95d2da4b6d48d254b"
+        },
+        "judge_receipt.json": {
+          "size": 52081,
+          "sha256": "aa80c14220d585cbe8bbd105b4e3834deffd16a438ca6892952783bd439b62b4"
+        }
+      },
+      "plan_sha256": "c6075364e63399a30b44ff98e2728f6c4fb6afa9f0f8b2c20a4b7cc5ef59a686",
+      "scene_sha256": "f79e0e2f407b54dbfc7af4ea92bcc2588562c311c9d17636aca9ba6ab8d56372",
+      "attachments_expected": 22,
+      "handovers_expected": 4,
+      "judge_ok": true,
+      "judge_gates": {
+        "passed": true,
+        "collisions_zero": true,
+        "unapproved_collisions_zero": true,
+        "max_bottom_error_le_1e-11": true,
+        "parts_seated_9": true,
+        "support_zones_4": true,
+        "arms_home": true,
+        "attachments_complete": true,
+        "handovers_complete": true,
+        "withdrawals_complete": true
+      },
+      "judge_aggregate": true,
+      "judge_key_edge": {
+        "applicable": false,
+        "present": false
+      },
+      "stage_b_passed": true,
+      "stage_b_key_edge": {
+        "applicable": false,
+        "present": false,
+        "edges": []
+      }
+    },
+    "B3": {
+      "mode": "mode_a",
+      "layout": "H3_asym_stagger",
+      "base_case": "A3",
+      "base_makespan_s": 42.89656267195858,
+      "m4_gain_s": 1.8479956785822296,
+      "source_blobs": {
+        "tpg.json": {
+          "size": 4516430,
+          "sha256": "35f6cd16c7160c74c5d8293f1f02f0920282b6672d4b20caf0a1239399683644"
+        },
+        "reference.json": {
+          "size": 3444331,
+          "sha256": "36cd7205d69fa115d17e5c91f8f88f8f86c0736b616263ae77c0a647359cf61d"
+        },
+        "replay.json": {
+          "size": 32456002,
+          "sha256": "3346cea419db05d45ee54c8c04a320b8d6b4be3af06c0f9f05efca14ac1440d1"
+        },
+        "validation.json": {
+          "size": 30795,
+          "sha256": "52f603b92107d04e845c298c7f2f73ad7b3180598b3eb531b96925a50dbd9ae3"
+        },
+        "judge_receipt.json": {
+          "size": 33551,
+          "sha256": "fc5f524abb1fea905d914b64b6b4fa6656d17b6873d694a235b1826a22bdb440"
+        }
+      },
+      "plan_sha256": "13a3dbac92ca5000fec417457967f1176a1264808be338166663a65928917660",
+      "scene_sha256": "f79e0e2f407b54dbfc7af4ea92bcc2588562c311c9d17636aca9ba6ab8d56372",
+      "attachments_expected": 18,
+      "handovers_expected": 0,
+      "judge_ok": true,
+      "judge_gates": {
+        "passed": true,
+        "collisions_zero": true,
+        "unapproved_collisions_zero": true,
+        "max_bottom_error_le_1e-11": true,
+        "parts_seated_9": true,
+        "support_zones_4": true,
+        "arms_home": true,
+        "attachments_complete": true,
+        "handovers_complete": true,
+        "withdrawals_complete": true
+      },
+      "judge_aggregate": true,
+      "judge_key_edge": {
+        "applicable": false,
+        "present": false
+      },
+      "stage_b_passed": true,
+      "stage_b_key_edge": {
+        "applicable": false,
+        "present": false,
+        "edges": []
+      }
+    }
+  },
+  "videos": {
+    "mode-a.mp4": {
+      "case": "B1",
+      "kind": "overview",
+      "fps": 24.0,
+      "frame_count": 849,
+      "source_kinematic_seconds": 35.36113809623099,
+      "sha256": "85a1a12c4dc0e845b684b63dde39cc5f93ac9a3952b567b62881a2edf4106eb2",
+      "size_bytes": 3985027,
+      "width": 1280,
+      "height": 720,
+      "encoded_seconds": 35.375
+    },
+    "mode-b.mp4": {
+      "case": "B2",
+      "kind": "overview",
+      "fps": 24.0,
+      "frame_count": 1392,
+      "source_kinematic_seconds": 58.006046680484644,
+      "sha256": "967a8a01bac17717bc4a6c79e82b7bf13651a22a6002d308d0483f7e29ac9034",
+      "size_bytes": 6023646,
+      "width": 1280,
+      "height": 720,
+      "encoded_seconds": 58.0
+    },
+    "handovers.mp4": {
+      "case": "B2",
+      "kind": "closeup",
+      "fps": 24.0,
+      "frame_count": 360,
+      "source_kinematic_seconds": 15.0,
+      "sha256": "ccad37a6e08add9882921981f0903168a3631d87c4368dd96a286aa1d7184ebc",
+      "size_bytes": 2023701,
+      "width": 1280,
+      "height": 720,
+      "encoded_seconds": 15.0
+    }
+  }
+}

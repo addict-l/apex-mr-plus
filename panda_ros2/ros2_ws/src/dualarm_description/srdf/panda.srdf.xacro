@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<robot name="panda_workcell" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="arm_mode" default="dual"/>
+  <xacro:macro name="arm_semantics" params="side">
+    <xacro:property name="p" value="${side}_panda_"/>
+    <group name="${side}_arm"><chain base_link="${p}link0" tip_link="${p}hand_tcp"/></group>
+    <group name="${side}_hand">
+      <link name="${p}hand"/><link name="${p}leftfinger"/><link name="${p}rightfinger"/>
+    </group>
+    <end_effector name="${side}_gripper" parent_link="${p}link8" group="${side}_hand" parent_group="${side}_arm"/>
+    <disable_collisions link1="worktable" link2="${p}link0" reason="Mounted"/>
+    <disable_collisions link1="${p}link0" link2="${p}link1" reason="Adjacent"/>
+    <disable_collisions link1="${p}link1" link2="${p}link2" reason="Adjacent"/>
+    <disable_collisions link1="${p}link2" link2="${p}link3" reason="Adjacent"/>
+    <disable_collisions link1="${p}link3" link2="${p}link4" reason="Adjacent"/>
+    <disable_collisions link1="${p}link4" link2="${p}link5" reason="Adjacent"/>
+    <disable_collisions link1="${p}link5" link2="${p}link6" reason="Adjacent"/>
+    <disable_collisions link1="${p}link6" link2="${p}link7" reason="Adjacent"/>
+    <disable_collisions link1="${p}link7" link2="${p}hand" reason="Fixed"/>
+    <disable_collisions link1="${p}hand" link2="${p}leftfinger" reason="Adjacent"/>
+    <disable_collisions link1="${p}hand" link2="${p}rightfinger" reason="Adjacent"/>
+  </xacro:macro>
+  <xacro:arm_semantics side="left"/>
+  <xacro:if value="${'$(arg arm_mode)' == 'dual'}">
+    <xacro:arm_semantics side="right"/>
+  </xacro:if>
+</robot>

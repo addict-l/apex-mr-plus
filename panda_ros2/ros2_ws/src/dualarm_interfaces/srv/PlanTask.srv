@@ -1,0 +1,13 @@
+string task_toml_path
+string skills_toml_path
+string arm_mode                   # "single" | "dual"
+float64 time_budget_s
+bool enable_hmax
+bool enable_pdb
+---
+bool solved
+string status                     # "solved" | "no_plan" | "unknown" | "budget"
+string plan_json
+float64 estimated_cost_s
+uint32 expanded_states
+string message

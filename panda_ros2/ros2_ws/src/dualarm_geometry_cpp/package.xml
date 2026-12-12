@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>dualarm_geometry_cpp</name>
+  <version>0.1.0</version>
+  <description>Panda in-process kinematics, collision checking and lifecycle services.</description>
+  <maintainer email="15070539830@163.com">Panda SkillNet maintainers</maintainer>
+  <license>LicenseRef-Undeclared</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+  <build_depend>pybind11-dev</build_depend>
+  <depend>ament_index_cpp</depend>
+  <depend>dualarm_description</depend>
+  <depend>dualarm_interfaces</depend>
+  <depend>rclcpp</depend>
+  <depend>rclcpp_lifecycle</depend>
+  <depend>sensor_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>urdf</depend>
+  <depend>eigen</depend>
+  <depend>pinocchio</depend>
+  <depend>coal</depend>
+  <depend>tinyxml2_vendor</depend>
+  <depend>xacro</depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>lifecycle_msgs</exec_depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+  <test_depend>launch_testing_ament_cmake</test_depend>
+  <test_depend>rclpy</test_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

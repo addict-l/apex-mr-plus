@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.8)
+project(dualarm_description)
+find_package(ament_cmake REQUIRED)
+
+install(DIRECTORY launch rviz srdf urdf DESTINATION share/${PROJECT_NAME})
+if(BUILD_TESTING)
+  find_package(launch_testing_ament_cmake REQUIRED)
+  find_package(ament_cmake_pytest REQUIRED)
+  add_launch_test(test/test_description_launch.py TIMEOUT 100)
+  ament_add_pytest_test(description_model test/test_description_model.py)
+endif()
+ament_package()

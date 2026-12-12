@@ -1,0 +1,27 @@
+services:
+  ros2_dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        LIBFRANKA_VERSION: ${LIBFRANKA_VERSION:-0.9.2}
+    image: panda-skillnet-ros2:humble
+    container_name: panda_skillnet_ros2_dev
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+      - colcon_build:/workspace/ros2_ws/build
+      - colcon_install:/workspace/ros2_ws/install
+      - colcon_log:/workspace/ros2_ws/log
+    environment:
+      - ROS_DOMAIN_ID=42
+      - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+      - PYTHONUNBUFFERED=1
+    stdin_open: true
+    tty: true
+    network_mode: bridge
+
+volumes:
+  colcon_build:
+  colcon_install:
+  colcon_log:

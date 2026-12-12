@@ -1,0 +1,34 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 43; 47; 52
+    Fixed Frame: world
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Workcell grid
+      Enabled: true
+      Cell Size: 0.1
+      Plane Cell Count: 24
+    - Class: rviz_default_plugins/RobotModel
+      Name: Panda workcell
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Durability Policy: Transient Local
+      Visual Enabled: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Planning scene
+      Enabled: true
+      Topic:
+        Value: /planning_scene/markers
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 3.2
+      Focal Point: {X: 0.0, Y: 0.0, Z: 0.6}
+      Pitch: 0.45
+      Yaw: 0.85

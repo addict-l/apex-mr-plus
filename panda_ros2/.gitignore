@@ -1,0 +1,20 @@
+# ROS 2 / colcon build artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Runtime outputs & rosbag2 recordings
+out/
+bags/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

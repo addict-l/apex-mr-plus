@@ -1,0 +1,1126 @@
+{
+  "passed": true,
+  "collisions": 0,
+  "unapproved_collisions": 0,
+  "part_positions": {
+    "Orange_01": {
+      "position_error_m": 1.788364452201523e-16,
+      "orientation_error_rad": 4.1936324126890087e-17,
+      "target_bottom_m": [
+        0.04,
+        0.008,
+        0.018000000217556954
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          3.816391647148974e-17,
+          -1.6997067470839248e-17,
+          0.040000000000000084
+        ],
+        [
+          -3.816391647148974e-17,
+          1.0,
+          -3.642864013997243e-18,
+          0.008000000000000142
+        ],
+        [
+          1.6997067470839248e-17,
+          3.642864013997243e-18,
+          1.0,
+          0.018000000217556884
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Orange_02": {
+      "position_error_m": 3.5267401835258315e-16,
+      "orientation_error_rad": 2.22352263897714e-16,
+      "target_bottom_m": [
+        0.04,
+        0.024,
+        0.018000000217556954
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          -2.220446049250313e-16,
+          7.388171689887727e-18,
+          0.040000000000000285
+        ],
+        [
+          2.220446049250313e-16,
+          1.0,
+          -9.062979819361112e-18,
+          0.02400000000000001
+        ],
+        [
+          -7.388171689887724e-18,
+          9.062979819361115e-18,
+          1.0,
+          0.018000000217556746
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Red_01": {
+      "position_error_m": 3.916404785989501e-16,
+      "orientation_error_rad": 1.0313354431225913e-16,
+      "target_bottom_m": [
+        -0.04,
+        0.008,
+        0.0020000002175569534
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          -5.551115123125783e-17,
+          -6.229714430504488e-17,
+          -0.039999999999999994
+        ],
+        [
+          5.551115123125783e-17,
+          1.0,
+          -6.06144030971646e-17,
+          0.008000000000000061
+        ],
+        [
+          6.229714430504488e-17,
+          6.06144030971646e-17,
+          1.0,
+          0.0020000002175565666
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Red_02": {
+      "position_error_m": 1.1332296892945629e-13,
+      "orientation_error_rad": 2.1301618148158964e-15,
+      "target_bottom_m": [
+        -0.04,
+        0.024,
+        0.0020000002175569534
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          -2.220446049250299e-16,
+          6.706551007997699e-16,
+          -0.03999999999989375
+        ],
+        [
+          2.2204460492503123e-16,
+          1.0,
+          -2.0096037635550674e-15,
+          0.023999999999978323
+        ],
+        [
+          -6.706551007997695e-16,
+          2.0096037635550674e-15,
+          1.0,
+          0.0020000002175898698
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Blue_01": {
+      "position_error_m": 5.712326140539278e-16,
+      "orientation_error_rad": 1.6178577007050004e-16,
+      "target_bottom_m": [
+        0.04,
+        0.008,
+        0.0020000002175569534
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          -1.3877787807814452e-16,
+          -7.524767475155011e-17,
+          0.039999999999999765
+        ],
+        [
+          1.3877787807814452e-16,
+          1.0,
+          -3.539948301765559e-17,
+          0.008000000000000377
+        ],
+        [
+          7.524767475155011e-17,
+          3.539948301765558e-17,
+          1.0,
+          0.0020000002175565943
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Blue_02": {
+      "position_error_m": 3.916827369161601e-16,
+      "orientation_error_rad": 1.6234735951546356e-16,
+      "target_bottom_m": [
+        0.04,
+        0.024,
+        0.0020000002175569534
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          1.1102230246251563e-16,
+          -7.573507754157972e-17,
+          0.040000000000000306
+        ],
+        [
+          -1.1102230246251563e-16,
+          1.0,
+          -9.107640488807065e-17,
+          0.02400000000000024
+        ],
+        [
+          7.573507754157972e-17,
+          9.107640488807065e-17,
+          1.0,
+          0.002000000217557007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Green_01": {
+      "position_error_m": 2.4796232269149782e-16,
+      "orientation_error_rad": 3.392134422365612e-16,
+      "target_bottom_m": [
+        -0.04,
+        0.008,
+        0.018000000217556954
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          -5.551115123085622e-17,
+          -2.542580591869359e-16,
+          -0.03999999999999997
+        ],
+        [
+          5.551115123085627e-17,
+          1.0,
+          2.1757093285063243e-16,
+          0.008000000000000132
+        ],
+        [
+          2.542580591869359e-16,
+          -2.1757093285063243e-16,
+          1.0,
+          0.018000000217556746
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Green_02": {
+      "position_error_m": 2.852763173004607e-16,
+      "orientation_error_rad": 3.2240958272398475e-16,
+      "target_bottom_m": [
+        -0.04,
+        0.024,
+        0.018000000217556954
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          2.7755575615628904e-16,
+          1.3299377322058978e-16,
+          -0.03999999999999985
+        ],
+        [
+          -2.7755575615628904e-16,
+          1.0,
+          -9.603852113248574e-17,
+          0.02399999999999988
+        ],
+        [
+          -1.3299377322058983e-16,
+          9.603852113248572e-17,
+          1.0,
+          0.018000000217556746
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "Bridge_deck_12x4": {
+      "position_error_m": 5.81747996895797e-14,
+      "orientation_error_rad": 7.219778962740028e-16,
+      "target_bottom_m": [
+        0.0,
+        0.016,
+        0.03400000005587936
+      ],
+      "observed_bottom": [
+        [
+          1.0,
+          -2.769752249782695e-31,
+          -5.417615190675113e-16,
+          1.1907717722839565e-14
+        ],
+        [
+          5.355189771127448e-31,
+          1.0,
+          4.772279739976456e-16,
+          0.016000000000055702
+        ],
+        [
+          5.417615190675113e-16,
+          -4.772279739976456e-16,
+          1.0,
+          0.034000000055867535
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "maximum_part_position_error_m": 1.1332296892945629e-13,
+  "support_zones": [
+    {
+      "part": "Green_01",
+      "slot": "L2_f",
+      "clearance_m": 2.000000967411486e-05,
+      "collision": false,
+      "native_pair": [
+        -1,
+        -1
+      ],
+      "passed": true
+    },
+    {
+      "part": "Green_02",
+      "slot": "L2_b",
+      "clearance_m": 2.000000967410792e-05,
+      "collision": false,
+      "native_pair": [
+        -1,
+        -1
+      ],
+      "passed": true
+    },
+    {
+      "part": "Orange_01",
+      "slot": "R2_f",
+      "clearance_m": 2.0000009674024655e-05,
+      "collision": false,
+      "native_pair": [
+        -1,
+        -1
+      ],
+      "passed": true
+    },
+    {
+      "part": "Orange_02",
+      "slot": "R2_b",
+      "clearance_m": 2.0000009674149555e-05,
+      "collision": false,
+      "native_pair": [
+        -1,
+        -1
+      ],
+      "passed": true
+    }
+  ],
+  "parking_errors_rad": {
+    "A": 0.0,
+    "B": 0.0
+  },
+  "home_errors_rad": {
+    "A": 0.0,
+    "B": 0.0
+  },
+  "handover_withdrawals": [],
+  "handover_events": [],
+  "all_attachment_events": [
+    {
+      "node": "m0005::skill",
+      "time_s": 0.8178216217351205,
+      "part": "Blue_02",
+      "giver": null,
+      "receiver": "B",
+      "position_error_m": 1.734723475976807e-18,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0009::skill",
+      "time_s": 1.4553442456413135,
+      "part": "Blue_02",
+      "giver": "B",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    },
+    {
+      "node": "m0017::skill",
+      "time_s": 2.9613203470870015,
+      "part": "Red_01",
+      "giver": null,
+      "receiver": "A",
+      "position_error_m": 1.3877787807814457e-17,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0021::skill",
+      "time_s": 3.9931959493868114,
+      "part": "Red_01",
+      "giver": "A",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    },
+    {
+      "node": "m0029::skill",
+      "time_s": 7.851022151508853,
+      "part": "Red_02",
+      "giver": null,
+      "receiver": "B",
+      "position_error_m": 1.734723475976807e-18,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0033::skill",
+      "time_s": 8.514992861624714,
+      "part": "Red_02",
+      "giver": "B",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    },
+    {
+      "node": "m0041::skill",
+      "time_s": 12.071659269778426,
+      "part": "Blue_01",
+      "giver": null,
+      "receiver": "A",
+      "position_error_m": 3.878959614448864e-18,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0045::skill",
+      "time_s": 12.638739411048606,
+      "part": "Blue_01",
+      "giver": "A",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    },
+    {
+      "node": "m0053::skill",
+      "time_s": 15.195604635541413,
+      "part": "Orange_02",
+      "giver": null,
+      "receiver": "B",
+      "position_error_m": 3.878959614448864e-18,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0057::skill",
+      "time_s": 16.08715152296165,
+      "part": "Orange_02",
+      "giver": "B",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    },
+    {
+      "node": "m0065::skill",
+      "time_s": 19.770445352366153,
+      "part": "Green_01",
+      "giver": null,
+      "receiver": "A",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0069::skill",
+      "time_s": 20.638220785803085,
+      "part": "Green_01",
+      "giver": "A",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    },
+    {
+      "node": "m0077::skill",
+      "time_s": 22.871946027891923,
+      "part": "Green_02",
+      "giver": null,
+      "receiver": "B",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0081::skill",
+      "time_s": 23.693874389572102,
+      "part": "Green_02",
+      "giver": "B",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    },
+    {
+      "node": "m0089::skill",
+      "time_s": 27.31950455773215,
+      "part": "Orange_01",
+      "giver": null,
+      "receiver": "A",
+      "position_error_m": 1.734723475976807e-18,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0093::skill",
+      "time_s": 28.33014427943972,
+      "part": "Orange_01",
+      "giver": "A",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    },
+    {
+      "node": "m0101::skill",
+      "time_s": 32.32582109419362,
+      "part": "Bridge_deck_12x4",
+      "giver": null,
+      "receiver": "B",
+      "position_error_m": 8.614089404480772e-17,
+      "orientation_error_rad": 0.0,
+      "kind": "attach_at_pick"
+    },
+    {
+      "node": "m0105::skill",
+      "time_s": 32.838928045728046,
+      "part": "Bridge_deck_12x4",
+      "giver": "B",
+      "receiver": null,
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0,
+      "kind": "detach_at_place"
+    }
+  ],
+  "native_samples": 5144,
+  "sweep_clearance": "not_measured",
+  "key_clearances": [
+    {
+      "kind": "neighbor_final_seat",
+      "node": "m0033::skill",
+      "part": "Red_02",
+      "time_s": 8.514992861624714,
+      "native": {
+        "dist_queries": 44,
+        "tcp": {
+          "B": [
+            1.0,
+            7.216449660063511e-16,
+            -5.412337245047647e-16,
+            -0.0399999999998938,
+            7.216449660063524e-16,
+            -1.0,
+            2.4424906541753444e-15,
+            0.023999999999978417,
+            -5.412337245047629e-16,
+            -2.4424906541753444e-15,
+            -1.0,
+            0.010700000217589822
+          ],
+          "A": [
+            0.12898559425178702,
+            -0.9771881435442212,
+            0.16871884480434401,
+            -0.41066929165542543,
+            -0.906930312685393,
+            -0.18505570397907278,
+            -0.3784597658367208,
+            -0.19852340058364523,
+            0.4010487805839696,
+            -0.10420037687748027,
+            -0.9101110685244429,
+            0.16764772416675983
+          ]
+        },
+        "unfiltered_minimum_distance_m": 0.0001600004583380346,
+        "unfiltered_pair_handles": [
+          121,
+          122
+        ],
+        "allowed_collisions": {},
+        "clearance_scope": "external_filtered",
+        "unfiltered_distance_is_lower_bound": false,
+        "pair_handles": [
+          121,
+          122
+        ],
+        "aabb_separated": 2029,
+        "faces": [
+          {
+            "axis": 0,
+            "side": "B",
+            "part": "Red_02",
+            "pads": [
+              {
+                "wall_clearance_m": 1.999998900339972e-06,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.00869999981001017,
+                "overlap_area_m2": 4.0928561047265766e-05,
+                "sign": -1,
+                "contact_height_m": 0.007148800061292393,
+                "pad": 104
+              },
+              {
+                "wall_clearance_m": 1.9999989004614027e-06,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.008699999810010198,
+                "overlap_area_m2": 4.0928561047260054e-05,
+                "sign": 1,
+                "contact_height_m": 0.007148800061291696,
+                "pad": 109
+              }
+            ]
+          }
+        ],
+        "timing": {
+          "distance_seconds": 1.0740000000000123,
+          "aabb_seconds": 0.014000000000010004,
+          "collision_seconds": 0.049000000000006594
+        },
+        "distance_is_lower_bound": false,
+        "coll_queries": 32,
+        "ok": true,
+        "minimum_distance_m": 0.0001600004583380346,
+        "pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ],
+        "unfiltered_pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ]
+      },
+      "timing": {
+        "rpc_seconds": 1.2189999999973224,
+        "serialization_seconds": 0.0,
+        "log_seconds": 0.0,
+        "state_fk_seconds": 0.0,
+        "face_seconds": 0.004000000000019099,
+        "aabb_seconds": 0.014000000000010004,
+        "native_seconds": 1.1539999999999964,
+        "geometry_seconds": 1.1499999999999773,
+        "distance_seconds": 1.0740000000000123,
+        "restore_seconds": 0.0,
+        "collision_seconds": 0.049000000000006594
+      }
+    },
+    {
+      "kind": "neighbor_final_seat",
+      "node": "m0045::skill",
+      "part": "Blue_01",
+      "time_s": 12.638739411048606,
+      "native": {
+        "dist_queries": 51,
+        "tcp": {
+          "B": [
+            0.10182562813963014,
+            -0.9478562525393741,
+            -0.3019934866449677,
+            0.40560260603593346,
+            -0.8975751990325893,
+            -0.21843259021244843,
+            0.38294381521926785,
+            0.3520739678409482,
+            -0.42894090914201444,
+            0.2320683693550139,
+            -0.873014300231862,
+            0.1749626886555855
+          ],
+          "A": [
+            1.0,
+            1.4571677198205177e-16,
+            5.199833619240479e-16,
+            0.03999999999999998,
+            1.4571677198205182e-16,
+            -1.0,
+            -1.318389841742373e-16,
+            0.007999999999999983,
+            5.199833619240479e-16,
+            1.318389841742374e-16,
+            -1.0,
+            0.010700000217556654
+          ]
+        },
+        "unfiltered_minimum_distance_m": 0.0001600004583379444,
+        "unfiltered_pair_handles": [
+          121,
+          122
+        ],
+        "allowed_collisions": {},
+        "clearance_scope": "external_filtered",
+        "unfiltered_distance_is_lower_bound": false,
+        "pair_handles": [
+          121,
+          122
+        ],
+        "aabb_separated": 2023,
+        "faces": [
+          {
+            "axis": 0,
+            "side": "A",
+            "part": "Blue_01",
+            "pads": [
+              {
+                "wall_clearance_m": 1.999998900208133e-06,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.008699999810010003,
+                "overlap_area_m2": 4.092856104727294e-05,
+                "sign": -1,
+                "contact_height_m": 0.0071488000612933075,
+                "pad": 58
+              },
+              {
+                "wall_clearance_m": 1.9999989005949764e-06,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.008699999810010087,
+                "overlap_area_m2": 4.0928561047254416e-05,
+                "sign": 1,
+                "contact_height_m": 0.007148800061291049,
+                "pad": 63
+              }
+            ]
+          }
+        ],
+        "timing": {
+          "distance_seconds": 1.0739999999999839,
+          "aabb_seconds": 0.012000000000000455,
+          "collision_seconds": 0.05000000000001137
+        },
+        "distance_is_lower_bound": false,
+        "coll_queries": 38,
+        "ok": true,
+        "minimum_distance_m": 0.0001600004583379444,
+        "pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ],
+        "unfiltered_pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ]
+      },
+      "timing": {
+        "rpc_seconds": 1.2030000000086147,
+        "serialization_seconds": 0.0,
+        "log_seconds": 0.0,
+        "state_fk_seconds": 0.0009999999999763531,
+        "face_seconds": 0.004000000000019099,
+        "aabb_seconds": 0.012000000000000455,
+        "native_seconds": 1.150999999999982,
+        "geometry_seconds": 1.1459999999999866,
+        "distance_seconds": 1.0739999999999839,
+        "restore_seconds": 0.0,
+        "collision_seconds": 0.05000000000001137
+      }
+    },
+    {
+      "kind": "neighbor_final_seat",
+      "node": "m0081::skill",
+      "part": "Green_02",
+      "time_s": 23.693874389572102,
+      "native": {
+        "dist_queries": 43,
+        "tcp": {
+          "B": [
+            1.0,
+            -4.5933429173635553e-32,
+            -3.67761376907083e-16,
+            -0.0399999999999608,
+            4.5933429173635553e-32,
+            -1.0,
+            2.4980018054066017e-16,
+            0.024000000000041533,
+            -3.67761376907083e-16,
+            -2.4980018054066017e-16,
+            -1.0,
+            0.02670000021761365
+          ],
+          "A": [
+            0.12898559425178702,
+            -0.9771881435442212,
+            0.16871884480434401,
+            -0.41066929165542543,
+            -0.906930312685393,
+            -0.18505570397907278,
+            -0.3784597658367208,
+            -0.19852340058364523,
+            0.4010487805839696,
+            -0.10420037687748027,
+            -0.9101110685244429,
+            0.16764772416675983
+          ]
+        },
+        "unfiltered_minimum_distance_m": 0.0001600004583379444,
+        "unfiltered_pair_handles": [
+          121,
+          122
+        ],
+        "allowed_collisions": {},
+        "clearance_scope": "external_filtered",
+        "unfiltered_distance_is_lower_bound": false,
+        "pair_handles": [
+          121,
+          122
+        ],
+        "aabb_separated": 2029,
+        "faces": [
+          {
+            "axis": 0,
+            "side": "B",
+            "part": "Green_02",
+            "pads": [
+              {
+                "wall_clearance_m": 1.99999886139543e-06,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.008699999810067013,
+                "overlap_area_m2": 4.0928561048752546e-05,
+                "sign": -1,
+                "contact_height_m": 0.00714880006145365,
+                "pad": 104
+              },
+              {
+                "wall_clearance_m": 1.999998939416353e-06,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.008699999810067041,
+                "overlap_area_m2": 4.0928561045122854e-05,
+                "sign": 1,
+                "contact_height_m": 0.007148800061016704,
+                "pad": 109
+              }
+            ]
+          }
+        ],
+        "timing": {
+          "distance_seconds": 0.9899999999998954,
+          "aabb_seconds": 0.012000000000057298,
+          "collision_seconds": 0.07699999999994134
+        },
+        "distance_is_lower_bound": false,
+        "coll_queries": 32,
+        "ok": true,
+        "minimum_distance_m": 0.0001600004583379444,
+        "pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ],
+        "unfiltered_pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ]
+      },
+      "timing": {
+        "rpc_seconds": 1.1410000000032596,
+        "serialization_seconds": 0.0,
+        "log_seconds": 0.0,
+        "state_fk_seconds": 0.0,
+        "face_seconds": 0.004000000000019099,
+        "aabb_seconds": 0.012000000000057298,
+        "native_seconds": 1.0980000000000132,
+        "geometry_seconds": 1.093999999999994,
+        "distance_seconds": 0.9899999999998954,
+        "restore_seconds": 0.0,
+        "collision_seconds": 0.07699999999994134
+      }
+    },
+    {
+      "kind": "neighbor_final_seat",
+      "node": "m0093::skill",
+      "part": "Orange_01",
+      "time_s": 28.33014427943972,
+      "native": {
+        "dist_queries": 57,
+        "tcp": {
+          "B": [
+            -0.09321769407083935,
+            -0.960495011533813,
+            -0.26222088843335123,
+            0.4723648017154852,
+            -0.8756333466085581,
+            -0.04626732841622849,
+            0.4807552148737668,
+            0.3216263787716287,
+            -0.47389524561786045,
+            0.274424246632628,
+            -0.8367285276843992,
+            0.14080703809537304
+          ],
+          "A": [
+            1.0,
+            -3.6776137690708296e-16,
+            -1.3509159069169395e-16,
+            0.03999999999999993,
+            -3.6776137690708305e-16,
+            -1.0,
+            -7.147060721024443e-16,
+            0.007999999999999816,
+            -1.350915906916937e-16,
+            7.147060721024443e-16,
+            -1.0,
+            0.02670000021755689
+          ]
+        },
+        "unfiltered_minimum_distance_m": 0.0001600004583379444,
+        "unfiltered_pair_handles": [
+          121,
+          122
+        ],
+        "allowed_collisions": {},
+        "clearance_scope": "external_filtered",
+        "unfiltered_distance_is_lower_bound": false,
+        "pair_handles": [
+          121,
+          122
+        ],
+        "aabb_separated": 2017,
+        "faces": [
+          {
+            "axis": 0,
+            "side": "A",
+            "part": "Orange_01",
+            "pads": [
+              {
+                "wall_clearance_m": 1.999998900190786e-06,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.008699999810010184,
+                "overlap_area_m2": 4.092856104727273e-05,
+                "sign": -1,
+                "contact_height_m": 0.007148800061293224,
+                "pad": 58
+              },
+              {
+                "wall_clearance_m": 1.99999890060365e-06,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.008699999810010267,
+                "overlap_area_m2": 4.092856104725305e-05,
+                "sign": 1,
+                "contact_height_m": 0.007148800061290829,
+                "pad": 63
+              }
+            ]
+          }
+        ],
+        "timing": {
+          "distance_seconds": 1.2079999999997995,
+          "aabb_seconds": 0.014999999999986358,
+          "collision_seconds": 0.09100000000006503
+        },
+        "distance_is_lower_bound": false,
+        "coll_queries": 44,
+        "ok": true,
+        "minimum_distance_m": 0.0001600004583379444,
+        "pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ],
+        "unfiltered_pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ]
+      },
+      "timing": {
+        "rpc_seconds": 1.375,
+        "serialization_seconds": 0.0,
+        "log_seconds": 0.0,
+        "state_fk_seconds": 0.0,
+        "face_seconds": 0.0049999999999954525,
+        "aabb_seconds": 0.014999999999986358,
+        "native_seconds": 1.3349999999999795,
+        "geometry_seconds": 1.3290000000000077,
+        "distance_seconds": 1.2079999999997995,
+        "restore_seconds": 0.0009999999999763531,
+        "collision_seconds": 0.09100000000006503
+      }
+    },
+    {
+      "kind": "deck_final_seat",
+      "node": "m0105::skill",
+      "part": "Bridge_deck_12x4",
+      "time_s": 32.838928045728046,
+      "native": {
+        "dist_queries": 31,
+        "tcp": {
+          "B": [
+            -6.661338147750939e-16,
+            1.0000000000000002,
+            -4.121492704044907e-16,
+            3.3899430947684084e-14,
+            1.0000000000000002,
+            2.220446049250313e-16,
+            -1.2757001226805675e-15,
+            0.016000000000070964,
+            -1.2757001226805673e-15,
+            -4.121492704044913e-16,
+            -1.0000000000000004,
+            0.036300000055846354
+          ],
+          "A": [
+            0.9848077530121944,
+            8.459157121044136e-15,
+            0.17364817766700788,
+            -0.16200000000345074,
+            3.0985250181393804e-15,
+            -1.0000000000000004,
+            3.114173573792508e-14,
+            0.07299999999710081,
+            0.17364817766700788,
+            -3.013056957411002e-14,
+            -0.9848077530121948,
+            0.09999999999225409
+          ]
+        },
+        "unfiltered_minimum_distance_m": 0.0001600004583379444,
+        "unfiltered_pair_handles": [
+          121,
+          122
+        ],
+        "allowed_collisions": [
+          [
+            104,
+            127,
+            "declared_contact"
+          ],
+          [
+            109,
+            127,
+            "declared_contact"
+          ]
+        ],
+        "clearance_scope": "external_filtered",
+        "unfiltered_distance_is_lower_bound": false,
+        "pair_handles": [
+          121,
+          122
+        ],
+        "aabb_separated": 2037,
+        "faces": [
+          {
+            "axis": 1,
+            "side": "B",
+            "part": "Bridge_deck_12x4",
+            "pads": [
+              {
+                "wall_clearance_m": -1.5109421699910364e-10,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.002299999809989378,
+                "overlap_area_m2": 4.237070763725174e-06,
+                "sign": -1,
+                "contact_height_m": 0.0007600009027728832,
+                "pad": 104
+              },
+              {
+                "wall_clearance_m": -1.5106421322186314e-10,
+                "valid": true,
+                "pad_tip_height_from_bottom_m": 0.002299999809989392,
+                "overlap_area_m2": 4.237070762783413e-06,
+                "sign": 1,
+                "contact_height_m": 0.0007600009026049064,
+                "pad": 109
+              }
+            ]
+          }
+        ],
+        "timing": {
+          "distance_seconds": 0.43700000000018235,
+          "aabb_seconds": 0.014000000000010004,
+          "collision_seconds": 0.08099999999996044
+        },
+        "distance_is_lower_bound": false,
+        "coll_queries": 24,
+        "ok": true,
+        "minimum_distance_m": 0.0001600004583379444,
+        "pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ],
+        "unfiltered_pair": [
+          "/Red_01 [#121]",
+          "/Red_02 [#122]"
+        ]
+      },
+      "timing": {
+        "rpc_seconds": 0.5929999999934807,
+        "serialization_seconds": 0.0,
+        "log_seconds": 0.0,
+        "state_fk_seconds": 0.0010000000000331966,
+        "face_seconds": 0.003999999999962256,
+        "aabb_seconds": 0.014000000000010004,
+        "native_seconds": 0.549000000000035,
+        "geometry_seconds": 0.5430000000000064,
+        "distance_seconds": 0.43700000000018235,
+        "restore_seconds": 0.0010000000000331966,
+        "collision_seconds": 0.08099999999996044
+      }
+    }
+  ],
+  "maximum_time_step_s": 0.04864698841779003,
+  "reference_plan_sha256": "bd32a3b0738d868e2642c89c93e7285fee9c0c0cdda10e74f752f4b78b522497",
+  "replay_wall_s": 457.04700000000594,
+  "waiting_pose_collision_check": "passed on sampled synchronous timeline",
+  "scope": "native sampled stopped-scene synchronous validation"
+}

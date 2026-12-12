@@ -1,0 +1,298 @@
+[
+  {
+    "arm": "B",
+    "reference_order": 1,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a001"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 6,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a002"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 11,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a002"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 13,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a003"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 18,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a004"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 23,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a004"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 25,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a005"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 30,
+    "metadata": {
+      "primitive": "giver_to_handoff_free_join",
+      "symbolic_id": "a006"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 33,
+    "metadata": {
+      "primitive": "taker_handoff_insert_free_join",
+      "symbolic_id": "a006"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 40,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a007"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 45,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a007"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 47,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a008"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 52,
+    "metadata": {
+      "primitive": "giver_to_handoff_free_join",
+      "symbolic_id": "a009"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 55,
+    "metadata": {
+      "primitive": "taker_handoff_insert_free_join",
+      "symbolic_id": "a009"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 62,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a010"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 67,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a010"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 69,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a011"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 74,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a012"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 79,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a012"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 81,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a013"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 86,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a014"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 91,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a014"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 93,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a015"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 98,
+    "metadata": {
+      "primitive": "giver_to_handoff_free_join",
+      "symbolic_id": "a016"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 101,
+    "metadata": {
+      "primitive": "taker_handoff_insert_free_join",
+      "symbolic_id": "a016"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 108,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a017"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 113,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a017"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 115,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a018"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 120,
+    "metadata": {
+      "primitive": "giver_to_handoff_free_join",
+      "symbolic_id": "a019"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 123,
+    "metadata": {
+      "primitive": "taker_handoff_insert_free_join",
+      "symbolic_id": "a019"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 130,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a020"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 135,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a020"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 137,
+    "metadata": {
+      "primitive": "approach_pick_free_join",
+      "symbolic_id": "a021"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 142,
+    "metadata": {
+      "primitive": "approach_place_free_join",
+      "symbolic_id": "a022"
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 147,
+    "metadata": {
+      "primitive": "post_place_park",
+      "symbolic_id": "a022"
+    }
+  },
+  {
+    "arm": "A",
+    "reference_order": 148,
+    "metadata": {
+      "primitive": "return_to_park",
+      "symbolic_id": null
+    }
+  },
+  {
+    "arm": "B",
+    "reference_order": 149,
+    "metadata": {
+      "primitive": "return_to_park",
+      "symbolic_id": null
+    }
+  }
+]

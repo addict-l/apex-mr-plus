@@ -1,0 +1,13 @@
+string task_toml_path
+string skills_toml_path
+WorldFactState current_state
+FaultReport fault
+string[] cuts_json                # exact (state, action, path_version) cuts
+string[] capability_overrides_json
+float64 time_budget_s
+---
+bool solved
+string status
+string plan_json
+float64 estimated_cost_s
+string message

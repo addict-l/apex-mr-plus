@@ -1,0 +1,13 @@
+string task_toml_path
+string arm_mode
+bool first_bringup
+bool enable_recovery
+---
+bool success
+uint32 replan_count
+float64 total_wall_s
+string report_path
+---
+string stage                      # "PLANNING" | "COMPILING" | "EXECUTING" | "RECOVERING"
+float64 progress_ratio
+string message

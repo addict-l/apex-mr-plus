@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>dualarm_skillnet_planner</name>
+  <version>0.1.0</version>
+  <description>SkillNet symbolic planning and measured-state replanning for the Panda workcell.</description>
+  <maintainer email="15070539830@163.com">Panda SkillNet maintainers</maintainer>
+  <license>LicenseRef-Undeclared</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>dualarm_interfaces</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>python3-tomli</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

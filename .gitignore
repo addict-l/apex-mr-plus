@@ -1,20 +1,22 @@
+# Local environments and generated data
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.coverage
+*.egg-info/
 .venv/
 venv/
 .env
 .env.*
+out/
+local_backups/
+ppt_output/
+*.log
+*.docx
+*.pptx
+*.bak
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
-*.log
-apex_mr_scene3/results/coppeliasim-*
-apex_mr_scene3/logs/
-
-# Regenerable search caches and historical diagnostics stay local.
-# Keep both complete baseline backups: current planning and audits use them.
-apex_mr_scene3/results/apex/history/
-apex_mr_scene3/results/apex/diagnostics/
-apex_mr_scene3/results/apex/ik_solutions/
-apex_mr_scene3/results/apex/rrt_paths/
-apex_mr_scene3/scenes/_Scene3_Prefix_Diagnostic.ttt
+sim_coppeliasim/dualarm_skillnet/results/

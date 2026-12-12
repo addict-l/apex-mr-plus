@@ -1,0 +1,14 @@
+string plan_json
+string arm_mode
+bool first_bringup
+float64[] current_left_q          # 7 joints
+float64[] current_right_q         # 7 joints (empty in single mode)
+ObjectPoseState[] scene_objects
+string[] frozen_completed_nodes
+uint32 revision
+---
+bool success
+TpgGraph graph
+string failure_step_id
+string failure_reason
+float64 compile_time_ms
